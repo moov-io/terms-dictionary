@@ -50,3 +50,7 @@ python3 scripts/check_dictionary.py
 ```
 
 The script confirms that every term has a unique kebab-case id, that every internal `#` link resolves, and that entries are in order. GitHub Actions runs the same check on each push and pull request.
+
+## License
+
+This dictionary is released under [CC0 1.0](LICENSE). When you contribute, you agree that your contribution is released under CC0 1.0.

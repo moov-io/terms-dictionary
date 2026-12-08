@@ -533,3 +533,7 @@ As part of Moov's initiative to offer open source fintech infrastructure, we hav
 - [**Moov RTP 20022**](https://github.com/moov-io/rtp20022): implements ISO 20022 message types for The Clearing House RTP network.
 
 - [**Moov Watchman**](https://github.com/moov-io/watchman): offers search functions over numerous trade sanction lists from the United States and European Union.
+
+## License
+
+This dictionary is released under [CC0 1.0](LICENSE). When you contribute, you agree that your contribution is released under CC0 1.0.
